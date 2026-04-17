@@ -1,0 +1,141 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    h1, h2 {
+    font-family: 'Pacifico', cursive;
+}
+    margin: 0;
+    background: linear-gradient(to right, #ffe6f0, #fff0f5);
+}
+
+/* HEADER PORTADA */
+.hero {
+    background: 
+        
+        url("fondooo.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 50vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* NAV */
+nav {
+    background: #ff4d88;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffe6f0;
+    transform: scale(1.1);
+}
+/* CARDS */
+.card {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* GRID */
+.grid {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.box {
+    flex: 1;
+    min-width: 150px;
+    background: #ffe6f0;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.box img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: contain; /* 🔥 CAMBIO CLAVE */
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.box:hover {
+    transform: translateY(-8px);
+    background: #ffd6e8;
+}
+
+/* FORMULARIO */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    margin: 5px 0 15px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #ff4d88;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #e6005c;
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    background: #ff4d88;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
